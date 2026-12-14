@@ -1,0 +1,332 @@
+[
+  {
+    "slug": "website-design",
+    "title": "Custom Website Design & Development | Zion Creative",
+    "description": "We build custom Squarespace websites and provide Webflow and Shopify development.",
+    "name": "A defined scope. A personal process.",
+    "audience": "Ormond Beach businesses",
+    "businessLabel": "business",
+    "serviceType": "Website design and development",
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "United States"
+      }
+    ],
+    "location": "Ormond Beach, Florida · Working with teams nationwide",
+    "headline": "Custom websites.",
+    "emphasis": "Clear next steps.",
+    "intro": "We build custom Squarespace websites and provide Webflow and Shopify development. The starting point is the customer journey: explain the offer, show relevant work and make the next step easy. Our Ormond Beach studio collaborates with brands, agencies and nonprofits nationwide.",
+    "cta": "Talk about your website",
+    "secondaryLabel": "Explore website pricing",
+    "secondaryHref": "/pricing/#websites",
+    "featureIntro": "Website design and development shaped around the decisions your customers need to make.",
+    "hero": "/images/work-project-equiventures-east-1280.webp",
+    "heroMobile": "/images/work-project-equiventures-east-640.webp",
+    "heroAlt": "Equiventures East, selected creative work by Zion Creative",
+    "heroCaption": "Equiventures East · Custom website experience",
+    "heroLink": "/project/equiventures-east",
+    "introTitle": "Make the information clear.",
+    "introEmphasis": "Make the introduction personal.",
+    "introParagraphs": [
+      "Choosing a professional service or a place to stay involves more than finding a phone number. People want to understand the offer, see who is behind it, and feel confident about the next step. Your website should answer those questions in a way that feels like your business.",
+      "We bring the content, imagery, and page structure together around that decision. Service details, team introductions, frequently asked questions, and inquiry paths each have a role, with a mobile layout that keeps the experience easy to follow."
+    ],
+    "features": [
+      {
+        "icon": "photo",
+        "title": "The right detail before an inquiry.",
+        "text": "Introduce the people, setting, and services that help someone make a considered choice. Explain what is included and what happens after a contact or booking request."
+      },
+      {
+        "icon": "photo",
+        "title": "Your business, in its own words.",
+        "text": "Use authentic imagery, clear writing, and a visual direction that reflects the experience people can expect from your business."
+      },
+      {
+        "icon": "campaign",
+        "title": "Connections that fit the business.",
+        "text": "Review the booking, ordering, inquiry, or membership tools you already use. Scope supported links and embeds around their capabilities and fees."
+      },
+      {
+        "icon": "strategy",
+        "title": "A foundation for search.",
+        "text": "Build descriptive titles, service content, internal links, and appropriate structured data. Match location details to where your business actually operates."
+      },
+      {
+        "icon": "management",
+        "title": "A careful redesign and handoff.",
+        "text": "Review important existing pages and plan redirects where needed. Provide training for the agreed platform and establish who handles future updates."
+      },
+      {
+        "icon": "branding",
+        "title": "A connected brand experience.",
+        "text": "Bring your identity into every page. Logo design, supporting creative, and ongoing marketing can be scoped alongside the website."
+      }
+    ],
+    "workTitle": "A sense of place.",
+    "workEmphasis": "A clearer introduction.",
+    "workIntro": "Explore the actual project scope, client and collaborators in each case study. Selected work illustrates a relevant capability rather than a claim of a local office or client in every city.",
+    "projects": [
+      {
+        "name": "Equiventures East",
+        "path": "/project/equiventures-east",
+        "image": "work-project-equiventures-east",
+        "text": "Central Florida · Website design, branding, photography, and video for an equestrian vacation destination.",
+        "alt": "Equiventures East, selected creative work by Zion Creative"
+      },
+      {
+        "name": "The Villas",
+        "path": "/the-villas",
+        "image": "work-the-villas",
+        "text": "Brand direction, website design, photography, and social creative for a senior care community in Sherman, Illinois.",
+        "alt": "Brand and website design for The Villas Senior Care Community in Sherman, Illinois"
+      }
+    ],
+    "localEyebrow": "Personal collaboration. Practical creative.",
+    "localTitle": "A studio you work with directly.",
+    "localEmphasis": "Based in Ormond Beach.",
+    "localParagraphs": [
+      "Zion Creative was founded by Nick and Ellen in 2017. Our studio is now based in Ormond Beach, Florida, with roots and ongoing client work in Central Illinois. We collaborate directly on discovery, design and reviews; any travel or on-site work is agreed separately."
+    ],
+    "steps": [
+      {
+        "title": "Understand the customer journey",
+        "text": "Review the current site, audience, brand assets, and the actions the new website needs to support."
+      },
+      {
+        "title": "Plan the content and design",
+        "text": "Agree on the page structure and visual direction, with clear responsibilities for copy and imagery."
+      },
+      {
+        "title": "Build and review",
+        "text": "Develop responsive pages and agreed integrations, then check key journeys on desktop and mobile."
+      },
+      {
+        "title": "Prepare for launch",
+        "text": "Check links, metadata, redirects, and domain requirements, then provide training or ongoing care."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is included in a proposal?",
+        "a": "We agree on the deliverables, content responsibilities, review stages, platform or file requirements, timeline and ongoing costs before work begins."
+      },
+      {
+        "q": "Can we work together outside Florida?",
+        "a": "Yes. We collaborate remotely with brands, nonprofits and agency teams. Our case studies identify the actual clients and collaborators; the studio is based in Ormond Beach, Florida."
+      }
+    ],
+    "sectionOptions": {
+      "investmentCopy": "Custom Squarespace websites start at $2,500. AI-built website hosting and care starts at $75/month, with the agreed initial build included and no startup fee. Larger builds, Shopify development, photography, and integrations are quoted to scope. Platform and paid-tool fees are separate.",
+      "investmentHref": "/pricing/#websites",
+      "investmentCta": "Compare website options",
+      "faqLabel": "Ormond Beach website",
+      "processIcons": [
+        "email",
+        "strategy",
+        "web",
+        "management"
+      ],
+      "exploreIntro": "Connect your identity, website, and ongoing marketing around the same business goals.",
+      "mockup": {
+        "src": "/images/work-the-villas-1280.webp",
+        "alt": "Brand and website design for The Villas Senior Care Community in Sherman, Illinois",
+        "caption": "The Villas · Selected project",
+        "href": "/the-villas",
+        "address": "The Villas",
+        "width": 894,
+        "height": 571,
+        "artwork": true
+      },
+      "explore": [
+        {
+          "href": "/logo-design-ormond-beach",
+          "title": "Logo Design & Branding",
+          "text": "Create an identity that stays recognizable across the places you appear.",
+          "image": "work-anvil-and-forge",
+          "alt": "Anvil and Forge brand and packaging design"
+        },
+        {
+          "href": "/brand-management-services",
+          "title": "Marketing Services",
+          "text": "Keep your creative, content, and customer communications connected.",
+          "image": "work-the-villas",
+          "alt": "The Villas brand and website creative"
+        },
+        {
+          "href": "/portfolio",
+          "title": "More of our work",
+          "text": "Explore the brands, websites, and creative behind the services.",
+          "image": "work-project-equiventures-east",
+          "alt": "Equiventures East, selected creative work by Zion Creative"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "logo-brand-design",
+    "title": "Logo Design & Brand Identity Services | Zion Creative",
+    "description": "We create logos and brand identities for the places people encounter your business: websites, packaging, signage and everyday communication.",
+    "name": "A defined scope. A personal process.",
+    "audience": "Ormond Beach businesses",
+    "businessLabel": "business",
+    "serviceType": "Logo design and brand identity",
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "United States"
+      }
+    ],
+    "location": "Ormond Beach, Florida · Working with teams nationwide",
+    "headline": "A recognizable identity.",
+    "emphasis": "A practical brand system.",
+    "intro": "We create logos and brand identities for the places people encounter your business: websites, packaging, signage and everyday communication. The scope can include a logo family, typography, color and application guidance, with a clear deliverable list and review process.",
+    "cta": "Talk about your brand",
+    "secondaryLabel": "Explore identity work",
+    "secondaryHref": "/portfolio/",
+    "featureIntro": "A useful identity system, from the first impression to the details your team uses every day.",
+    "hero": "/images/work-garrison-group-1280.webp",
+    "heroMobile": "/images/work-garrison-group-640.webp",
+    "heroAlt": "Garrison Group, selected creative work by Zion Creative",
+    "heroCaption": "Garrison Group · Brand identity",
+    "heroLink": "/garrison-group",
+    "introTitle": "A stronger first impression.",
+    "introEmphasis": "A consistent one after that.",
+    "introParagraphs": [
+      "An identity needs to feel right for the audience and stay useful beyond its first presentation. For a professional service, that might mean confidence and clarity. For a hospitality or retail business, it may need to carry more of the setting and personality.",
+      "We explore those choices with you, then test the direction in real applications. The goal is a recognizable system your team can use across a website, print materials, and customer communications, with clear guidance at handoff."
+    ],
+    "features": [
+      {
+        "icon": "branding",
+        "title": "A considered refresh or a fresh start.",
+        "text": "Review your existing identity, audience expectations, and future plans. Decide what recognition to preserve and where a new direction would serve the business better."
+      },
+      {
+        "icon": "strategy",
+        "title": "A logo that works at every size.",
+        "text": "Develop a primary mark and agreed variations. Review legibility in small digital placements and practical uses such as signage and print."
+      },
+      {
+        "icon": "photo",
+        "title": "A recognizable visual language.",
+        "text": "Choose color, typography, and supporting graphics that belong together. Document font licensing and the intended uses of your brand assets."
+      },
+      {
+        "icon": "print",
+        "title": "Applications that make it real.",
+        "text": "Test the direction on the materials your business actually needs. Menus, business cards, packaging, and social layouts are scoped around your priorities."
+      },
+      {
+        "icon": "management",
+        "title": "Guidance your team can use.",
+        "text": "Provide an agreed set of logo files and brand guidelines, explaining color, spacing, and appropriate use so future materials stay consistent."
+      },
+      {
+        "icon": "campaign",
+        "title": "A coordinated introduction.",
+        "text": "Plan how the identity will appear across your website and customer touchpoints. Additional rollout design can be included in the scope."
+      }
+    ],
+    "workTitle": "Character in the details.",
+    "workEmphasis": "Consistency in the system.",
+    "workIntro": "Explore the actual project scope, client and collaborators in each case study. Selected work illustrates a relevant capability rather than a claim of a local office or client in every city.",
+    "projects": [
+      {
+        "name": "Garrison Group",
+        "path": "/garrison-group",
+        "image": "work-garrison-group",
+        "text": "Creative direction and brand identity for a real estate business, presented through its visual system and applications.",
+        "alt": "Garrison Group, selected creative work by Zion Creative"
+      },
+      {
+        "name": "Anvil & Forge",
+        "path": "/anvil-and-forge",
+        "image": "work-anvil-and-forge",
+        "text": "A brewery identity carried across packaging, website design, and photography, with a recognizable character across each application.",
+        "alt": "Brand and packaging design for Anvil & Forge brewery in Springfield, Illinois"
+      }
+    ],
+    "localEyebrow": "Personal collaboration. Practical creative.",
+    "localTitle": "A studio you work with directly.",
+    "localEmphasis": "Based in Ormond Beach.",
+    "localParagraphs": [
+      "Zion Creative was founded by Nick and Ellen in 2017. Our studio is now based in Ormond Beach, Florida, with roots and ongoing client work in Central Illinois. We collaborate directly on discovery, design and reviews; any travel or on-site work is agreed separately."
+    ],
+    "steps": [
+      {
+        "title": "Discover the character",
+        "text": "Clarify the audience, business goals, existing recognition, and practical uses for the identity."
+      },
+      {
+        "title": "Explore a direction",
+        "text": "Develop and present the agreed concepts with a clear explanation of the visual choices."
+      },
+      {
+        "title": "Refine in context",
+        "text": "Review the chosen direction on relevant applications and work through the agreed revision rounds."
+      },
+      {
+        "title": "Prepare the handoff",
+        "text": "Deliver the approved files and guidelines, with rollout materials and support scoped as needed."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is included in a proposal?",
+        "a": "We agree on the deliverables, content responsibilities, review stages, platform or file requirements, timeline and ongoing costs before work begins."
+      },
+      {
+        "q": "Can we work together outside Florida?",
+        "a": "Yes. We collaborate remotely with brands, nonprofits and agency teams. Our case studies identify the actual clients and collaborators; the studio is based in Ormond Beach, Florida."
+      }
+    ],
+    "sectionOptions": {
+      "investmentCopy": "Logo and brand identity projects are quoted around the depth of strategy, deliverables, and applications you need. We agree on the concepts, revision rounds, final files, and any rollout design before work begins. Font licenses and third-party production costs are identified separately.",
+      "investmentHref": "/contact",
+      "investmentCta": "Discuss your project",
+      "faqLabel": "Ormond Beach branding",
+      "processIcons": [
+        "email",
+        "branding",
+        "print",
+        "management"
+      ],
+      "exploreIntro": "Connect your identity, website, and ongoing marketing around the same business goals.",
+      "mockup": {
+        "src": "/images/work-anvil-and-forge-1280.webp",
+        "alt": "Brand and packaging design for Anvil & Forge brewery in Springfield, Illinois",
+        "caption": "Anvil & Forge · Selected project",
+        "href": "/anvil-and-forge",
+        "address": "Anvil & Forge",
+        "width": 1280,
+        "height": 727,
+        "artwork": true
+      },
+      "explore": [
+        {
+          "href": "/web-design-ormond-beach",
+          "title": "Website Design",
+          "text": "Bring the brand online with a clear, considered customer experience.",
+          "image": "work-dolce-anna",
+          "alt": "Dolce Anna website displayed on a desktop monitor"
+        },
+        {
+          "href": "/brand-management-services",
+          "title": "Marketing Services",
+          "text": "Keep your creative, content, and customer communications connected.",
+          "image": "work-the-villas",
+          "alt": "The Villas brand and website creative"
+        },
+        {
+          "href": "/portfolio",
+          "title": "More of our work",
+          "text": "Explore the brands, websites, and creative behind the services.",
+          "image": "work-garrison-group",
+          "alt": "Garrison Group, selected creative work by Zion Creative"
+        }
+      ]
+    }
+  }
+]

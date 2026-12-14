@@ -469,7 +469,7 @@ export const specialtyPages = {
           "alt": "Anvil and Forge creative work"
         },
         {
-          "href": "/equestrian-web-design-ocala-fl",
+          "href": "/equestrian-web-design",
           "title": "Ocala equestrian websites",
           "text": "Website design and branding for Ocala horse businesses and equestrian destinations.",
           "image": "work-project-equiventures-east",

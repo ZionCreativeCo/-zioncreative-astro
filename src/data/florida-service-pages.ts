@@ -1099,7 +1099,7 @@ export const floridaServicePages = {
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-ormond-beach",
+          "href": "/brand-management-services",
           "title": "Marketing Services",
           "text": "Keep your creative, content, and customer communications connected.",
           "image": "work-the-villas",
@@ -1285,7 +1285,7 @@ export const floridaServicePages = {
           "alt": "Dolce Anna website displayed on a desktop monitor"
         },
         {
-          "href": "/marketing-ormond-beach",
+          "href": "/brand-management-services",
           "title": "Marketing Services",
           "text": "Keep your creative, content, and customer communications connected.",
           "image": "work-the-villas",

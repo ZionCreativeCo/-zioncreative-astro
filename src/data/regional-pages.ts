@@ -231,14 +231,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-bloomington-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-bloomington-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -425,14 +425,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-bloomington-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-bloomington-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -619,14 +619,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-bloomington-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-bloomington-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -805,14 +805,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-decatur-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-decatur-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -991,14 +991,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-decatur-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-decatur-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -1177,14 +1177,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-decatur-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-decatur-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -1371,14 +1371,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-champaign-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-champaign-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -1565,14 +1565,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-champaign-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-champaign-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -1759,14 +1759,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-champaign-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-champaign-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -1945,14 +1945,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-peoria-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-peoria-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -2131,14 +2131,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-peoria-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-peoria-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -2317,14 +2317,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-peoria-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-peoria-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -2503,14 +2503,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-st-louis-mo",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-st-louis-mo",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -2689,14 +2689,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-st-louis-mo",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-st-louis-mo",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -2875,14 +2875,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-st-louis-mo",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-st-louis-mo",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -3068,7 +3068,7 @@ export const regionalPages = {
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-chicago-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -3247,14 +3247,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-chicago-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-chicago-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -3433,7 +3433,7 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-chicago-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
@@ -3619,14 +3619,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-rockford-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-rockford-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -3805,14 +3805,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-rockford-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-rockford-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -3991,14 +3991,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/web-design-rockford-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-rockford-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -4735,14 +4735,14 @@ export const regionalPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-riverton-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-riverton-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -4928,7 +4928,7 @@ export const regionalPages = {
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-riverton-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -5114,7 +5114,7 @@ export const regionalPages = {
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-riverton-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",

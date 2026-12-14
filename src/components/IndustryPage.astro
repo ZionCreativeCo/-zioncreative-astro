@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import {reviewedPage} from '../lib/location-review';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
 import ProjectCTA from './ProjectCTA.astro';
@@ -8,7 +9,7 @@ import IndustrySections from './IndustrySections.astro';
 import '../styles/industry.css';
 import {industryPages} from '../data/industry-pages';
 interface Props {page:typeof industryPages[keyof typeof industryPages];}
-const {page}=Astro.props;
+const page=reviewedPage(Astro.props.page);
 const schema={'@context':'https://schema.org','@type':'Service','@id':`https://www.zioncreative.co/${page.slug}/#service`,name:'schemaName' in page?page.schemaName:'serviceType' in page?`${page.headline} ${page.serviceType}`:page.name,serviceType:'serviceType' in page?page.serviceType:`Website design and development for ${page.audience}`,description:page.description,url:`https://www.zioncreative.co/${page.slug}/`,provider:{'@type':'Organization','@id':'https://www.zioncreative.co/#organization',name:'Zion Creative',url:'https://www.zioncreative.co/'},areaServed:'areaServed' in page?page.areaServed:[{'@type':'City',name:'Springfield, Illinois'},{'@type':'Country',name:'United States'}]};
 ---
 <BaseLayout title={page.title} description={page.description}><Header/><main id="main">

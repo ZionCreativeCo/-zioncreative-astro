@@ -209,14 +209,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-jacksonville-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-jacksonville-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -395,14 +395,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/web-design-jacksonville-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-jacksonville-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -581,14 +581,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/web-design-jacksonville-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-jacksonville-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -775,14 +775,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-edwardsville-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-edwardsville-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -969,14 +969,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/web-design-edwardsville-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-edwardsville-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -1163,14 +1163,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/web-design-edwardsville-il",
+          "href": "/website-design",
           "title": "Website design",
           "text": "Bring the story online with a useful, considered customer experience.",
           "image": "work-koke-mill-church",
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-edwardsville-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -1349,14 +1349,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-naperville-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-naperville-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -1542,7 +1542,7 @@ export const expansionPages = {
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-naperville-il",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -1728,7 +1728,7 @@ export const expansionPages = {
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-naperville-il",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -1907,14 +1907,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-daytona-beach-fl",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-daytona-beach-fl",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -2100,7 +2100,7 @@ export const expansionPages = {
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-daytona-beach-fl",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -2286,7 +2286,7 @@ export const expansionPages = {
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-daytona-beach-fl",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
@@ -2465,14 +2465,14 @@ export const expansionPages = {
       },
       "explore": [
         {
-          "href": "/logo-design-deland-fl",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",
           "alt": "Anvil and Forge brand and packaging design"
         },
         {
-          "href": "/marketing-deland-fl",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -2658,7 +2658,7 @@ export const expansionPages = {
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/marketing-deland-fl",
+          "href": "/brand-management-services",
           "title": "Marketing support",
           "text": "Keep the message, creative, and customer communication connected.",
           "image": "work-the-villas",
@@ -2844,7 +2844,7 @@ export const expansionPages = {
           "alt": "Koke Mill Church website on a desktop monitor"
         },
         {
-          "href": "/logo-design-deland-fl",
+          "href": "/logo-brand-design",
           "title": "Logo & brand design",
           "text": "Build a recognizable identity and the practical materials around it.",
           "image": "work-anvil-and-forge",

@@ -1,0 +1,5 @@
+---
+import IndustryPage from '../components/IndustryPage.astro';
+import hubs from '../data/service-hubs.json';
+---
+<IndustryPage page={hubs.find(page=>page.slug==='website-design')}/>

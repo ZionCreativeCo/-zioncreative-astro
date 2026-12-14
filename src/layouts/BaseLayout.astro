@@ -4,9 +4,11 @@ import normalFont from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-no
 import italicFont from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-italic.woff2?url';
 import shareImages from '../data/share-images.json';
 import Analytics from '../components/Analytics.astro';
+import {consolidatedLocations} from '../lib/location-review';
 interface Props { title: string; description: string; noindex?: boolean; }
 const { title, description, noindex = false } = Astro.props;
-const live = import.meta.env.PUBLIC_SITE_LIVE === 'true' && !noindex;
+const retired=consolidatedLocations[Astro.url.pathname.replace(/\/$/,'')];
+const live = import.meta.env.PUBLIC_SITE_LIVE === 'true' && !noindex && !retired;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const pagePath = Astro.url.pathname.replace(/\/$/, '') || '/';
 const shareImage = shareImages[pagePath as keyof typeof shareImages] || shareImages.default;
