@@ -214,7 +214,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Chatham is a nearby extension of our Springfield home base. Koke Mill Church and Anvil & Forge are Springfield projects, showing two different ways we bring a local organization or business online. We agree on meetings, content, and any photography needs before beginning."
+      "Our Springfield roots connect us with Chatham businesses, now served from our Ormond Beach, Florida studio. Koke Mill Church and Anvil & Forge are Springfield projects, showing two different ways we bring a local organization or business online. We agree on meetings, content, and any photography needs before beginning."
     ],
     "steps": [
       {
@@ -257,7 +257,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Chatham?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Chatham, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Chatham, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -401,7 +401,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our studio works from Springfield, Illinois, with direct collaboration for Lincoln projects. Koke Mill Church is a Springfield church website; VPNE is a professional-services website project with Colossus. The examples show related approaches, with each project’s scope and credits clearly identified."
+      "Our studio works from Ormond Beach, Florida, with direct collaboration for Lincoln projects. Koke Mill Church is a Springfield church website; VPNE is a professional-services website project with Colossus. The examples show related approaches, with each project’s scope and credits clearly identified."
     ],
     "steps": [
       {
@@ -444,7 +444,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Lincoln?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Lincoln, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Lincoln, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -588,7 +588,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative is based in Springfield, Illinois, and works directly with Taylorville teams. Dolce Anna in Riverton is an example of a first website; Anvil & Forge in Springfield shows a broader identity and website project. We define the right scope for your own starting point."
+      "Zion Creative is based in Ormond Beach, Florida, and works directly with Taylorville teams. Dolce Anna in Riverton is an example of a first website; Anvil & Forge in Springfield shows a broader identity and website project. We define the right scope for your own starting point."
     ],
     "steps": [
       {
@@ -631,7 +631,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Taylorville?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Taylorville, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Taylorville, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -775,7 +775,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our independent Springfield studio collaborates remotely with Effingham teams. KP Corp and VPNE are professional-services projects completed in agency partnerships, with the agencies and roles identified in the case studies. We define the design, development, and content responsibilities for your project just as clearly."
+      "Our independent Ormond Beach studio collaborates remotely with Effingham teams. KP Corp and VPNE are professional-services projects completed in agency partnerships, with the agencies and roles identified in the case studies. We define the design, development, and content responsibilities for your project just as clearly."
     ],
     "steps": [
       {
@@ -818,7 +818,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Effingham?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Effingham, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Effingham, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -962,7 +962,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative works from Springfield, Illinois, with remote collaboration for Quincy businesses. KP Corp illustrates a substantial professional-services website; The Villas in Sherman shows how practical information and people-focused imagery can work together. Your content and review needs are agreed before design."
+      "Zion Creative works from Ormond Beach, Florida, with remote collaboration for Quincy businesses. KP Corp illustrates a substantial professional-services website; The Villas in Sherman shows how practical information and people-focused imagery can work together. Your content and review needs are agreed before design."
     ],
     "steps": [
       {
@@ -1005,7 +1005,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Quincy?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Quincy, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Quincy, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -1149,7 +1149,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "O’Fallon, Illinois is part of the Metro East area we can serve from our Springfield studio. We collaborate remotely and agree on any travel needs. Garrison Group shows brand identity work, while Ricco’s Pizza in Sherman demonstrates a custom website redesign. Their case studies identify the scope and actual project locations."
+      "O’Fallon, Illinois is part of the Metro East area we can serve from our Ormond Beach studio. We collaborate remotely and agree on any travel needs. Garrison Group shows brand identity work, while Ricco’s Pizza in Sherman demonstrates a custom website redesign. Their case studies identify the scope and actual project locations."
     ],
     "steps": [
       {
@@ -1192,7 +1192,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from O’Fallon?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with O’Fallon, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with O’Fallon, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -1336,7 +1336,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our Springfield studio works remotely with Aurora businesses and agency teams. KP Corp and VPNE show professional-services work in credited agency partnerships. We can scope design and development together or agree on a defined development role alongside your existing creative team."
+      "Our Ormond Beach studio works remotely with Aurora businesses and agency teams. KP Corp and VPNE show professional-services work in credited agency partnerships. We can scope design and development together or agree on a defined development role alongside your existing creative team."
     ],
     "steps": [
       {
@@ -1379,7 +1379,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Aurora?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Aurora, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Aurora, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -1523,7 +1523,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative is an independent Springfield studio collaborating remotely with Schaumburg businesses and agencies. KP Corp is a Webflow project with Ten Gun Design; Colossus is development for an agency-designed website. The case studies explain the creative partnerships and roles."
+      "Zion Creative is an independent Ormond Beach studio collaborating remotely with Schaumburg businesses and agencies. KP Corp is a Webflow project with Ten Gun Design; Colossus is development for an agency-designed website. The case studies explain the creative partnerships and roles."
     ],
     "steps": [
       {
@@ -1566,7 +1566,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Schaumburg?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Schaumburg, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Schaumburg, Illinois businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -1710,7 +1710,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our studio is based in Springfield, Illinois, serving St. Charles, Missouri through remote collaboration. Ricco’s Pizza in Sherman and Dolce Anna in Riverton are Illinois restaurant examples, demonstrating different visual experiences and practical customer journeys. Travel and new photography are separately agreed."
+      "Our studio is based in Ormond Beach, Florida, serving St. Charles, Missouri through remote collaboration. Ricco’s Pizza in Sherman and Dolce Anna in Riverton are Illinois restaurant examples, demonstrating different visual experiences and practical customer journeys. Travel and new photography are separately agreed."
     ],
     "steps": [
       {
@@ -1753,7 +1753,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from St. Charles?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with St. Charles, Missouri businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with St. Charles, Missouri businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -1933,7 +1933,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Chesterfield?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Chesterfield, Missouri businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Chesterfield, Missouri businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -2077,7 +2077,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our Springfield, Illinois studio offers remote website services to St. Peters businesses. KP Corp shows a broad professional-services offer, while Ricco’s Pizza in Sherman demonstrates an everyday menu and contact journey. We use the examples to discuss the structure your own customers need."
+      "Our Ormond Beach, Florida studio offers remote website services to St. Peters businesses. KP Corp shows a broad professional-services offer, while Ricco’s Pizza in Sherman demonstrates an everyday menu and contact journey. We use the examples to discuss the structure your own customers need."
     ],
     "steps": [
       {
@@ -2120,7 +2120,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from St. Peters?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with St. Peters, Missouri businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with St. Peters, Missouri businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -2264,7 +2264,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative is based in Springfield, Illinois, collaborating remotely with Columbia organizations. Koke Mill Church and Evangel are church projects in our portfolio, showing related experience with welcoming content, programs, and participation pathways. We discuss your organization’s own requirements before recommending the structure."
+      "Zion Creative is based in Ormond Beach, Florida, collaborating remotely with Columbia organizations. Koke Mill Church and Evangel are church projects in our portfolio, showing related experience with welcoming content, programs, and participation pathways. We discuss your organization’s own requirements before recommending the structure."
     ],
     "steps": [
       {
@@ -2307,7 +2307,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Columbia?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Columbia, Missouri organizations. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Columbia, Missouri organizations. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -2451,7 +2451,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our studio is based in Springfield, Illinois, offering remote services to Palm Coast businesses. KP Corp illustrates professional-services website work, while Equiventures East is a Central Florida project spanning website design, branding, photography, and video. We scope the right combination for your own business."
+      "Our studio is based in Ormond Beach, Florida, offering remote services to Palm Coast businesses. KP Corp illustrates professional-services website work, while Equiventures East is a Central Florida project spanning website design, branding, photography, and video. We scope the right combination for your own business."
     ],
     "steps": [
       {
@@ -2494,7 +2494,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Palm Coast?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Palm Coast, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Palm Coast, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -2681,7 +2681,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Flagler Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Flagler Beach, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Flagler Beach, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -2825,7 +2825,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our independent Springfield, Illinois studio collaborates remotely with Edgewater businesses. VPNE and KP Corp are professional-services website examples completed in credited agency partnerships. We agree on design, content, development, and review responsibilities around your own team."
+      "Our independent Ormond Beach, Florida studio collaborates remotely with Edgewater businesses. VPNE and KP Corp are professional-services website examples completed in credited agency partnerships. We agree on design, content, development, and review responsibilities around your own team."
     ],
     "steps": [
       {
@@ -2868,7 +2868,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Edgewater?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Edgewater, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Edgewater, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -3055,7 +3055,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Titusville?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Titusville, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Titusville, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -3199,7 +3199,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our independent studio is based in Springfield, Illinois, collaborating remotely with Sanford businesses. Anvil & Forge demonstrates brewery identity and beer-packaging work; Pillars Yogurt shows art direction and packaging within a product brand. Production specifications and final product copy are agreed inputs for the work."
+      "Our independent studio is based in Ormond Beach, Florida, collaborating remotely with Sanford businesses. Anvil & Forge demonstrates brewery identity and beer-packaging work; Pillars Yogurt shows art direction and packaging within a product brand. Production specifications and final product copy are agreed inputs for the work."
     ],
     "steps": [
       {
@@ -3242,7 +3242,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Sanford?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Sanford, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Sanford, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -3386,7 +3386,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative is based in Springfield, Illinois, and works remotely with Lake Mary teams. KP Corp and VPNE are professional-services projects with credited agency partners. We can define a full website scope or a development role that fits your existing creative team."
+      "Zion Creative is based in Ormond Beach, Florida, and works remotely with Lake Mary teams. KP Corp and VPNE are professional-services projects with credited agency partners. We can define a full website scope or a development role that fits your existing creative team."
     ],
     "steps": [
       {
@@ -3429,7 +3429,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Lake Mary?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Lake Mary, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Lake Mary, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -3573,7 +3573,7 @@ export const nextLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our Springfield, Illinois studio collaborates remotely with Winter Park businesses. Little Pond shows an expressive identity system, while Anvil & Forge connects branding with packaging and other applications. The examples demonstrate different visual directions rather than a fixed style for every business."
+      "Our Ormond Beach, Florida studio collaborates remotely with Winter Park businesses. Little Pond shows an expressive identity system, while Anvil & Forge connects branding with packaging and other applications. The examples demonstrate different visual directions rather than a fixed style for every business."
     ],
     "steps": [
       {
@@ -3616,7 +3616,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Winter Park?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Winter Park, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Winter Park, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -3803,7 +3803,7 @@ export const nextLocationPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Winter Garden?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Winter Garden, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Winter Garden, Florida businesses. We agree on communication, reviews, and responsibilities before the project. Any travel or on-site work is separately discussed and scoped."
       }
     ],
     "sectionOptions": {

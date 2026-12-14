@@ -154,7 +154,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative is based in Springfield, Illinois, and collaborates remotely with Orlando businesses and agencies. KP Corp was a Webflow project with Ten Gun Design; Colossus designed its own website, with Zion handling Webflow development. Those credited roles show how the work can fit into an existing team."
+      "Zion Creative is based in Ormond Beach, Florida, and collaborates remotely with Orlando businesses and agencies. KP Corp was a Webflow project with Ten Gun Design; Colossus designed its own website, with Zion handling Webflow development. Those credited roles show how the work can fit into an existing team."
     ],
     "steps": [
       {
@@ -197,7 +197,7 @@ export const demandLocationPages = {
       },
       {
         "q": "Where is Zion Creative based, and how do we collaborate from Orlando?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Orlando, Florida businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Orlando, Florida businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -341,7 +341,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our independent studio works from Springfield, Illinois, with remote collaboration for St. Augustine businesses. Dolce Anna in Riverton and Ricco’s Pizza in Sherman are Illinois website projects with different visual characters and practical customer journeys. New photography, travel, and any on-site work are agreed separately."
+      "Our independent studio works from Ormond Beach, Florida, with remote collaboration for St. Augustine businesses. Dolce Anna in Riverton and Ricco’s Pizza in Sherman are Illinois website projects with different visual characters and practical customer journeys. New photography, travel, and any on-site work are agreed separately."
     ],
     "steps": [
       {
@@ -384,7 +384,7 @@ export const demandLocationPages = {
       },
       {
         "q": "Where is Zion Creative based, and how do we collaborate from St. Augustine?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with St. Augustine, Florida businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with St. Augustine, Florida businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -528,7 +528,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative is based in Springfield, Illinois, serving Melbourne, Florida businesses through remote collaboration. KP Corp and VPNE are professional-services website projects completed in credited agency partnerships. We use those examples to discuss your own service structure and the right division of design, content, and development work."
+      "Zion Creative is based in Ormond Beach, Florida, serving Melbourne, Florida businesses through remote collaboration. KP Corp and VPNE are professional-services website projects completed in credited agency partnerships. We use those examples to discuss your own service structure and the right division of design, content, and development work."
     ],
     "steps": [
       {
@@ -571,7 +571,7 @@ export const demandLocationPages = {
       },
       {
         "q": "Where is Zion Creative based, and how do we collaborate from Melbourne?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Melbourne, Florida businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Melbourne, Florida businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -715,7 +715,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our Springfield, Illinois studio collaborates remotely with Cocoa Beach businesses. Ricco’s Pizza in Sherman shows a restaurant redesign; Dolce Anna in Riverton is a first website for an Italian gelateria. The examples identify their actual locations and scope, and any travel or new photography is discussed separately."
+      "Our Ormond Beach, Florida studio collaborates remotely with Cocoa Beach businesses. Ricco’s Pizza in Sherman shows a restaurant redesign; Dolce Anna in Riverton is a first website for an Italian gelateria. The examples identify their actual locations and scope, and any travel or new photography is discussed separately."
     ],
     "steps": [
       {
@@ -758,7 +758,7 @@ export const demandLocationPages = {
       },
       {
         "q": "Where is Zion Creative based, and how do we collaborate from Cocoa Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Cocoa Beach, Florida businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Cocoa Beach, Florida businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -902,7 +902,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative works from Springfield, Illinois, collaborating remotely with Downers Grove businesses and agencies. KP Corp with Ten Gun Design and VPNE with Colossus show professional-services website work in credited partnerships. The case studies explain our role so you can see how a similar collaboration might fit your team."
+      "Zion Creative works from Ormond Beach, Florida, collaborating remotely with Downers Grove businesses and agencies. KP Corp with Ten Gun Design and VPNE with Colossus show professional-services website work in credited partnerships. The case studies explain our role so you can see how a similar collaboration might fit your team."
     ],
     "steps": [
       {
@@ -945,7 +945,7 @@ export const demandLocationPages = {
       },
       {
         "q": "Where is Zion Creative based, and how do we collaborate from Downers Grove?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Downers Grove, Illinois businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Downers Grove, Illinois businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -1089,7 +1089,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our studio is based in Springfield, Illinois, offering remote collaboration for Bolingbrook businesses. KP Corp demonstrates a broad service offering; Ricco’s Pizza in Sherman shows a focused customer journey around a menu and contact actions. Those different examples help define a useful scope for your business."
+      "Our studio is based in Ormond Beach, Florida, offering remote collaboration for Bolingbrook businesses. KP Corp demonstrates a broad service offering; Ricco’s Pizza in Sherman shows a focused customer journey around a menu and contact actions. Those different examples help define a useful scope for your business."
     ],
     "steps": [
       {
@@ -1132,7 +1132,7 @@ export const demandLocationPages = {
       },
       {
         "q": "Where is Zion Creative based, and how do we collaborate from Bolingbrook?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Bolingbrook, Illinois businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Bolingbrook, Illinois businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -1276,7 +1276,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative is an independent studio in Springfield, Illinois, collaborating remotely with Elgin businesses. KP Corp illustrates a substantial service website, and The Villas in Sherman shows people-focused website and creative work. Each case study identifies the actual business, location, and project scope."
+      "Zion Creative is an independent studio in Ormond Beach, Florida, collaborating remotely with Elgin businesses. KP Corp illustrates a substantial service website, and The Villas in Sherman shows people-focused website and creative work. Each case study identifies the actual business, location, and project scope."
     ],
     "steps": [
       {
@@ -1319,7 +1319,7 @@ export const demandLocationPages = {
       },
       {
         "q": "Where is Zion Creative based, and how do we collaborate from Elgin?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Elgin, Illinois businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Elgin, Illinois businesses. We agree on communication, content responsibilities, review stages, and the handoff before the project. Travel and any on-site photography or production are separately discussed and scoped."
       }
     ],
     "sectionOptions": {
@@ -1463,7 +1463,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative is based in Springfield, Illinois, and works remotely with Evansville businesses. KP Corp is a Webflow project with Ten Gun Design, while The Villas in Sherman, Illinois brings together website design, branding, photography, and social creative. These examples show different scopes we can discuss with your team; meetings and any on-site production are agreed separately."
+      "Zion Creative is based in Ormond Beach, Florida, and works remotely with Evansville businesses. KP Corp is a Webflow project with Ten Gun Design, while The Villas in Sherman, Illinois brings together website design, branding, photography, and social creative. These examples show different scopes we can discuss with your team; meetings and any on-site production are agreed separately."
     ],
     "steps": [
       {
@@ -1506,7 +1506,7 @@ export const demandLocationPages = {
       },
       {
         "q": "How do we collaborate from Evansville?",
-        "a": "Zion Creative is based in Springfield, Illinois, working remotely with Evansville, Indiana businesses. We agree on communication, supplied content, review stages, and training before the project. Any travel, on-site photography, or outside production is discussed and quoted separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, working remotely with Evansville, Indiana businesses. We agree on communication, supplied content, review stages, and training before the project. Any travel, on-site photography, or outside production is discussed and quoted separately."
       }
     ],
     "sectionOptions": {
@@ -1650,7 +1650,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Our independent studio is based in Springfield, Illinois, collaborating remotely with Sebastian businesses. Dolce Anna in Riverton is a first custom Squarespace website for an Italian gelateria; Ricco’s Pizza in Sherman is a custom redesign of an existing Squarespace site. Their case studies show the different starting points, with actual project locations clearly identified."
+      "Our independent studio is based in Ormond Beach, Florida, collaborating remotely with Sebastian businesses. Dolce Anna in Riverton is a first custom Squarespace website for an Italian gelateria; Ricco’s Pizza in Sherman is a custom redesign of an existing Squarespace site. Their case studies show the different starting points, with actual project locations clearly identified."
     ],
     "steps": [
       {
@@ -1693,7 +1693,7 @@ export const demandLocationPages = {
       },
       {
         "q": "How do we collaborate from Sebastian?",
-        "a": "Zion Creative is based in Springfield, Illinois, working remotely with Sebastian, Florida businesses. We agree on communication, supplied content, review stages, and training before the project. Any travel, on-site photography, or outside production is discussed and quoted separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, working remotely with Sebastian, Florida businesses. We agree on communication, supplied content, review stages, and training before the project. Any travel, on-site photography, or outside production is discussed and quoted separately."
       }
     ],
     "sectionOptions": {
@@ -1837,7 +1837,7 @@ export const demandLocationPages = {
     "localTitle": "A direct creative partner.",
     "localEmphasis": "A defined project scope.",
     "localParagraphs": [
-      "Zion Creative works from Springfield, Illinois, with remote collaboration for Fort Pierce businesses. KP Corp demonstrates a Webflow website completed with Ten Gun Design; Anvil & Forge in Springfield shows connected branding, packaging, website, and photography work. We use those credited examples to define the right combination for your business."
+      "Zion Creative works from Ormond Beach, Florida, with remote collaboration for Fort Pierce businesses. KP Corp demonstrates a Webflow website completed with Ten Gun Design; Anvil & Forge in Springfield shows connected branding, packaging, website, and photography work. We use those credited examples to define the right combination for your business."
     ],
     "steps": [
       {
@@ -1880,7 +1880,7 @@ export const demandLocationPages = {
       },
       {
         "q": "How do we collaborate from Fort Pierce?",
-        "a": "Zion Creative is based in Springfield, Illinois, working remotely with Fort Pierce, Florida businesses. We agree on communication, supplied content, review stages, and training before the project. Any travel, on-site photography, or outside production is discussed and quoted separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, working remotely with Fort Pierce, Florida businesses. We agree on communication, supplied content, review stages, and training before the project. Any travel, on-site photography, or outside production is discussed and quoted separately."
       }
     ],
     "sectionOptions": {

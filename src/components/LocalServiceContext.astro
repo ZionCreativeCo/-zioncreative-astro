@@ -21,7 +21,7 @@ const faqs=kind==='web'?[
 ];
 ---
 <section class="local-context container" aria-labelledby="local-work-heading">
- <div class="local-heading"><h2 id="local-work-heading">Creative work with<br/>local roots.</h2><p>Zion Creative is based in Springfield, Illinois. Explore examples of our work for businesses and organizations in Springfield and nearby Sherman.</p></div>
+ <div class="local-heading"><h2 id="local-work-heading">Creative work with<br/>local roots.</h2><p>Zion Creative is based in Ormond Beach, Florida. Explore examples of our work for businesses and organizations in Springfield and nearby Sherman.</p></div>
  <div class="local-projects" style={`--local-columns:${selected.length}`}>{selected.map(project=><article><p class="local-place">{project.location}</p><h3><a href={project.href}>{project.name}</a></h3><p>{project.text}</p><a class="local-link" href={project.href}>Explore the {project.name} project <span aria-hidden="true">↗</span></a></article>)}</div>
  <div class="local-questions"><h2>{kind==='web'?'Planning your website':kind==='branding'?'Planning your brand':'Planning your next project'}</h2><div>{faqs.map(([question,answer])=><details><summary>{question}</summary><p>{answer}</p></details>)}<p class="local-next">{kind==='web'||kind==='branding'?<a href={`/pricing#${kind==='web'?'websites':'branding'}`}>Compare {kind==='web'?'website':'branding'} packages</a>:<a href="/contact">Discuss your project</a>}</p><p class="local-next"><a href="/sitemap/#service-areas">Explore our service areas across Illinois and beyond</a></p></div></div>
 </section>

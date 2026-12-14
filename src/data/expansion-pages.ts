@@ -139,7 +139,7 @@ export const expansionPages = {
     "localEmphasis": "The website follows.",
     "localParagraphs": [
       "Jacksonville, Illinois serves a mix of healthcare, agricultural, manufacturing, and independent businesses. We focus each project on the offer and audience behind it, whether the customer needs a clear service explanation, practical visiting information, or the confidence to request a conversation.",
-      "Our independent studio is based in nearby Springfield, Illinois. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
+      "Our independent studio is based in Ormond Beach, Florida. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
     ],
     "steps": [
       {
@@ -182,7 +182,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Jacksonville?",
-        "a": "Our independent studio is based in nearby Springfield, Illinois. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
+        "a": "Our independent studio is based in Ormond Beach, Florida. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
       }
     ],
     "sectionOptions": {
@@ -325,7 +325,7 @@ export const expansionPages = {
     "localEmphasis": "A useful final system.",
     "localParagraphs": [
       "Jacksonville, Illinois serves a mix of healthcare, agricultural, manufacturing, and independent businesses. We focus each project on the offer and audience behind it, whether the customer needs a clear service explanation, practical visiting information, or the confidence to request a conversation.",
-      "Our independent studio is based in nearby Springfield, Illinois. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
+      "Our independent studio is based in Ormond Beach, Florida. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
     ],
     "steps": [
       {
@@ -368,7 +368,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Jacksonville?",
-        "a": "Our independent studio is based in nearby Springfield, Illinois. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
+        "a": "Our independent studio is based in Ormond Beach, Florida. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
       }
     ],
     "sectionOptions": {
@@ -511,7 +511,7 @@ export const expansionPages = {
     "localEmphasis": "A clear plan for the work.",
     "localParagraphs": [
       "Jacksonville, Illinois serves a mix of healthcare, agricultural, manufacturing, and independent businesses. We focus each project on the offer and audience behind it, whether the customer needs a clear service explanation, practical visiting information, or the confidence to request a conversation.",
-      "Our independent studio is based in nearby Springfield, Illinois. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
+      "Our independent studio is based in Ormond Beach, Florida. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
     ],
     "steps": [
       {
@@ -554,7 +554,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Jacksonville?",
-        "a": "Our independent studio is based in nearby Springfield, Illinois. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
+        "a": "Our independent studio is based in Ormond Beach, Florida. We work with Jacksonville teams through direct planning and scheduled reviews, with content preparation, meetings, photography, and any on-site work agreed in the scope."
       }
     ],
     "sectionOptions": {
@@ -705,7 +705,7 @@ export const expansionPages = {
     "localEmphasis": "The website follows.",
     "localParagraphs": [
       "Edwardsville and Glen Carbon form a connected business community in the St. Louis Metro East. We plan around your actual offer, customers, and locations, with a consistent identity and practical information for people moving between the website and the real business.",
-      "Zion Creative is an independent studio based in Springfield, Illinois, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
+      "Zion Creative is an independent studio based in Ormond Beach, Florida, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
     ],
     "steps": [
       {
@@ -748,7 +748,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Edwardsville?",
-        "a": "Zion Creative is an independent studio based in Springfield, Illinois, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
+        "a": "Zion Creative is an independent studio based in Ormond Beach, Florida, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
       }
     ],
     "sectionOptions": {
@@ -899,7 +899,7 @@ export const expansionPages = {
     "localEmphasis": "A useful final system.",
     "localParagraphs": [
       "Edwardsville and Glen Carbon form a connected business community in the St. Louis Metro East. We plan around your actual offer, customers, and locations, with a consistent identity and practical information for people moving between the website and the real business.",
-      "Zion Creative is an independent studio based in Springfield, Illinois, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
+      "Zion Creative is an independent studio based in Ormond Beach, Florida, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
     ],
     "steps": [
       {
@@ -942,7 +942,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Edwardsville?",
-        "a": "Zion Creative is an independent studio based in Springfield, Illinois, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
+        "a": "Zion Creative is an independent studio based in Ormond Beach, Florida, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
       }
     ],
     "sectionOptions": {
@@ -1093,7 +1093,7 @@ export const expansionPages = {
     "localEmphasis": "A clear plan for the work.",
     "localParagraphs": [
       "Edwardsville and Glen Carbon form a connected business community in the St. Louis Metro East. We plan around your actual offer, customers, and locations, with a consistent identity and practical information for people moving between the website and the real business.",
-      "Zion Creative is an independent studio based in Springfield, Illinois, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
+      "Zion Creative is an independent studio based in Ormond Beach, Florida, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
     ],
     "steps": [
       {
@@ -1136,7 +1136,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Edwardsville?",
-        "a": "Zion Creative is an independent studio based in Springfield, Illinois, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
+        "a": "Zion Creative is an independent studio based in Ormond Beach, Florida, serving Edwardsville and Glen Carbon through direct remote collaboration. We agree on the review process, content responsibilities, and any travel or on-site requirements before beginning."
       }
     ],
     "sectionOptions": {
@@ -1279,7 +1279,7 @@ export const expansionPages = {
     "localEmphasis": "The website follows.",
     "localParagraphs": [
       "For a Naperville business, a useful website or brand project begins with the specific customer decision. A professional service needs to explain its offer clearly; a shop or hospitality business may need the product, setting, and practical visiting information to do more of the introduction.",
-      "Our independent studio is based in Springfield, Illinois, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
+      "Our independent studio is based in Ormond Beach, Florida, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
     ],
     "steps": [
       {
@@ -1322,7 +1322,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Naperville?",
-        "a": "Our independent studio is based in Springfield, Illinois, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
+        "a": "Our independent studio is based in Ormond Beach, Florida, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
       }
     ],
     "sectionOptions": {
@@ -1465,7 +1465,7 @@ export const expansionPages = {
     "localEmphasis": "A useful final system.",
     "localParagraphs": [
       "For a Naperville business, a useful website or brand project begins with the specific customer decision. A professional service needs to explain its offer clearly; a shop or hospitality business may need the product, setting, and practical visiting information to do more of the introduction.",
-      "Our independent studio is based in Springfield, Illinois, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
+      "Our independent studio is based in Ormond Beach, Florida, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
     ],
     "steps": [
       {
@@ -1508,7 +1508,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Naperville?",
-        "a": "Our independent studio is based in Springfield, Illinois, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
+        "a": "Our independent studio is based in Ormond Beach, Florida, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
       }
     ],
     "sectionOptions": {
@@ -1651,7 +1651,7 @@ export const expansionPages = {
     "localEmphasis": "A clear plan for the work.",
     "localParagraphs": [
       "For a Naperville business, a useful website or brand project begins with the specific customer decision. A professional service needs to explain its offer clearly; a shop or hospitality business may need the product, setting, and practical visiting information to do more of the introduction.",
-      "Our independent studio is based in Springfield, Illinois, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
+      "Our independent studio is based in Ormond Beach, Florida, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
     ],
     "steps": [
       {
@@ -1694,7 +1694,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Naperville?",
-        "a": "Our independent studio is based in Springfield, Illinois, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
+        "a": "Our independent studio is based in Ormond Beach, Florida, and collaborates remotely with Naperville teams. You work directly with the creative partner on the project, with agreed responsibilities for design, content, development, and approvals."
       }
     ],
     "sectionOptions": {
@@ -1837,7 +1837,7 @@ export const expansionPages = {
     "localEmphasis": "The website follows.",
     "localParagraphs": [
       "A Daytona Beach business may need to serve regular local customers and people discovering the area for the first time. We plan the content around the audience you actually reach, with clear service information and useful details for anyone deciding how to visit, book, order, or inquire.",
-      "Zion Creative is based in Springfield, Illinois, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
+      "Zion Creative is based in Ormond Beach, Florida, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
     ],
     "steps": [
       {
@@ -1880,7 +1880,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Daytona Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
       }
     ],
     "sectionOptions": {
@@ -2023,7 +2023,7 @@ export const expansionPages = {
     "localEmphasis": "A useful final system.",
     "localParagraphs": [
       "A Daytona Beach business may need to serve regular local customers and people discovering the area for the first time. We plan the content around the audience you actually reach, with clear service information and useful details for anyone deciding how to visit, book, order, or inquire.",
-      "Zion Creative is based in Springfield, Illinois, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
+      "Zion Creative is based in Ormond Beach, Florida, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
     ],
     "steps": [
       {
@@ -2066,7 +2066,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Daytona Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
       }
     ],
     "sectionOptions": {
@@ -2209,7 +2209,7 @@ export const expansionPages = {
     "localEmphasis": "A clear plan for the work.",
     "localParagraphs": [
       "A Daytona Beach business may need to serve regular local customers and people discovering the area for the first time. We plan the content around the audience you actually reach, with clear service information and useful details for anyone deciding how to visit, book, order, or inquire.",
-      "Zion Creative is based in Springfield, Illinois, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
+      "Zion Creative is based in Ormond Beach, Florida, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
     ],
     "steps": [
       {
@@ -2252,7 +2252,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from Daytona Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and offers remote creative services to Daytona Beach businesses. Our Central Florida portfolio includes Equiventures East, with website design, branding, photography, and video. Meetings, reviews, and any travel are agreed in advance."
       }
     ],
     "sectionOptions": {
@@ -2395,7 +2395,7 @@ export const expansionPages = {
     "localEmphasis": "The website follows.",
     "localParagraphs": [
       "DeLand’s business activity includes downtown businesses and companies serving customers beyond a storefront. We begin with your particular offer and audience, whether the project needs to introduce a shop, explain a service, or bring a new product or experience online.",
-      "Our independent studio is based in Springfield, Illinois, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
+      "Our independent studio is based in Ormond Beach, Florida, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
     ],
     "steps": [
       {
@@ -2438,7 +2438,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from DeLand?",
-        "a": "Our independent studio is based in Springfield, Illinois, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
+        "a": "Our independent studio is based in Ormond Beach, Florida, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
       }
     ],
     "sectionOptions": {
@@ -2581,7 +2581,7 @@ export const expansionPages = {
     "localEmphasis": "A useful final system.",
     "localParagraphs": [
       "DeLand’s business activity includes downtown businesses and companies serving customers beyond a storefront. We begin with your particular offer and audience, whether the project needs to introduce a shop, explain a service, or bring a new product or experience online.",
-      "Our independent studio is based in Springfield, Illinois, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
+      "Our independent studio is based in Ormond Beach, Florida, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
     ],
     "steps": [
       {
@@ -2624,7 +2624,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from DeLand?",
-        "a": "Our independent studio is based in Springfield, Illinois, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
+        "a": "Our independent studio is based in Ormond Beach, Florida, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
       }
     ],
     "sectionOptions": {
@@ -2767,7 +2767,7 @@ export const expansionPages = {
     "localEmphasis": "A clear plan for the work.",
     "localParagraphs": [
       "DeLand’s business activity includes downtown businesses and companies serving customers beyond a storefront. We begin with your particular offer and audience, whether the project needs to introduce a shop, explain a service, or bring a new product or experience online.",
-      "Our independent studio is based in Springfield, Illinois, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
+      "Our independent studio is based in Ormond Beach, Florida, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
     ],
     "steps": [
       {
@@ -2810,7 +2810,7 @@ export const expansionPages = {
       },
       {
         "q": "Where is your studio based, and how do we work together from DeLand?",
-        "a": "Our independent studio is based in Springfield, Illinois, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
+        "a": "Our independent studio is based in Ormond Beach, Florida, with remote collaboration for DeLand businesses. We agree on the content, creative, review stages, and any photography or travel needs before work begins. Equiventures East is an example of our broader Central Florida experience."
       }
     ],
     "sectionOptions": {
@@ -2931,7 +2931,7 @@ export const expansionPages = {
     "localEmphasis": "From the first conversation.",
     "localParagraphs": [
       "Ocala’s equine community gives this project a specific audience: riders, owners, guests, and the people comparing facilities or experiences. We plan the information around your actual services rather than assume every equestrian business needs the same pages or booking process.",
-      "Zion Creative is based in Springfield, Illinois, and collaborates remotely with Ocala businesses. Equiventures East is our Central Florida equestrian project. We agree on reviews, content responsibilities, and any on-site photography or travel before beginning."
+      "Zion Creative is based in Ormond Beach, Florida, and collaborates remotely with Ocala businesses. Equiventures East is our Central Florida equestrian project. We agree on reviews, content responsibilities, and any on-site photography or travel before beginning."
     ],
     "steps": [
       {
@@ -2974,7 +2974,7 @@ export const expansionPages = {
       },
       {
         "q": "Are you based in Ocala?",
-        "a": "Zion Creative is based in Springfield, Illinois, and offers remote website design and branding to Ocala businesses. Our featured equestrian project is Equiventures East in Central Florida. Any travel or on-site production is agreed separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and offers remote website design and branding to Ocala businesses. Our featured equestrian project is Equiventures East in Central Florida. Any travel or on-site production is agreed separately."
       }
     ],
     "sectionOptions": {

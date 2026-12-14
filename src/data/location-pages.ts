@@ -112,7 +112,7 @@ export const locationPages = {
     "localTitle": "A personal partner.",
     "localEmphasis": "From first call to launch.",
     "localParagraphs": [
-      "Zion Creative is an independent studio based in Springfield, Illinois, offering remote website design to New Smyrna Beach businesses. Equiventures East is an example of our work in Central Florida, with website design, branding, photography, and video in one project.",
+      "Zion Creative is an independent studio based in Ormond Beach, Florida, offering remote website design to New Smyrna Beach businesses. Equiventures East is an example of our work in Central Florida, with website design, branding, photography, and video in one project.",
       "From Canal Street’s independent businesses to the restaurants and shops along Flagler Avenue, the right website starts with the individual business. We talk through what you offer, who you want to reach, and how customers take the next step. You work directly with the person shaping the site, with agreed review points and a clear handoff."
     ],
     "steps": [
@@ -140,7 +140,7 @@ export const locationPages = {
       },
       {
         "q": "Are you based in New Smyrna Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois. We work remotely with businesses in Florida and elsewhere; our Equiventures East project is located in Central Florida. Project communication, responsibilities, and any travel requirements are agreed in advance."
+        "a": "Zion Creative is based in Ormond Beach, Florida. We work remotely with businesses in Florida and elsewhere; our Equiventures East project is located in Central Florida. Project communication, responsibilities, and any travel requirements are agreed in advance."
       },
       {
         "q": "Can you redesign our existing website?",

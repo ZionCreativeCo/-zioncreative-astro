@@ -87,7 +87,7 @@ export const sectorPages = {
     "localTitle": "A creative partner.",
     "localEmphasis": "With the handoff in mind.",
     "localParagraphs": [
-      "Zion Creative is an independent studio based in Springfield, Illinois. Our Anvil & Forge project brings identity, beer packaging, photography, and website work together. Pillars Yogurt provides another example of product-focused art direction and packaging.",
+      "Zion Creative is an independent studio based in Ormond Beach, Florida. Our Anvil & Forge project brings identity, beer packaging, photography, and website work together. Pillars Yogurt provides another example of product-focused art direction and packaging.",
       "We agree on the range, formats, artwork requirements, and review stages before beginning. Your team supplies or approves the product information and claims, while the printer or producer confirms the technical requirements for final files."
     ],
     "steps": [
@@ -270,7 +270,7 @@ export const sectorPages = {
     "localTitle": "Direct collaboration.",
     "localEmphasis": "Clear responsibilities.",
     "localParagraphs": [
-      "Our independent Springfield, Illinois studio works with businesses and agency teams. KP Corp was a project with Ten Gun Design; VPNE was a project with Colossus. Those partnerships demonstrate experience with substantial service content and coordinated creative teams.",
+      "Our independent Ormond Beach, Florida studio works with businesses and agency teams. KP Corp was a project with Ten Gun Design; VPNE was a project with Colossus. Those partnerships demonstrate experience with substantial service content and coordinated creative teams.",
       "Before work begins, we agree on the platform, page structure, design responsibilities, content preparation, integrations, and review process. Existing URLs, migration requirements, and the people maintaining the site are part of that planning."
     ],
     "steps": [
@@ -446,7 +446,7 @@ export const sectorPages = {
     "localTitle": "A personal creative process.",
     "localEmphasis": "A useful brand handoff.",
     "localParagraphs": [
-      "Zion Creative is an independent studio based in Springfield, Illinois. Garrison Group demonstrates our commercial real estate brand work through its mark, visual language, signage, and supporting applications.",
+      "Zion Creative is an independent studio based in Ormond Beach, Florida. Garrison Group demonstrates our commercial real estate brand work through its mark, visual language, signage, and supporting applications.",
       "We agree on the identity scope, concepts, revisions, and rollout deliverables before beginning. Your team supplies or approves the business information, and production partners confirm specifications for any printed or fabricated materials."
     ],
     "steps": [
@@ -629,7 +629,7 @@ export const sectorPages = {
     "localTitle": "A useful website.",
     "localEmphasis": "For the people maintaining it, too.",
     "localParagraphs": [
-      "Our independent Springfield, Illinois studio works directly with the people responsible for content and approvals. Koke Mill Church and Evangel are examples of our community-focused website work, with different identities and visitor journeys.",
+      "Our independent Ormond Beach, Florida studio works directly with the people responsible for content and approvals. Koke Mill Church and Evangel are examples of our community-focused website work, with different identities and visitor journeys.",
       "We agree on the page list, content preparation, platform, and third-party tools before development. Donation systems, event platforms, data handling requirements, and ongoing updates need clear owners within the project plan."
     ],
     "steps": [

@@ -92,7 +92,7 @@ export const floridaServicePages = {
     "localEmphasis": "Beyond a coastal cliché.",
     "localParagraphs": [
       "Canal Street shops and Flagler Avenue restaurants offer different experiences, and the branding should reflect the individual business. We explore your story and audience before choosing a visual direction, rather than defaulting to beach imagery because of the address.",
-      "Zion Creative is an independent studio based in Springfield, Illinois. We work remotely with New Smyrna Beach businesses through scheduled conversations, concept presentations, and shared reviews. Our Central Florida experience includes branding and website work for Equiventures East."
+      "Zion Creative is an independent studio based in Ormond Beach, Florida. We work remotely with New Smyrna Beach businesses through scheduled conversations, concept presentations, and shared reviews. Our Central Florida experience includes branding and website work for Equiventures East."
     ],
     "steps": [
       {
@@ -135,7 +135,7 @@ export const floridaServicePages = {
       },
       {
         "q": "Are you based in New Smyrna Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with New Smyrna Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with New Smyrna Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
       }
     ],
     "sectionOptions": {
@@ -278,7 +278,7 @@ export const floridaServicePages = {
     "localEmphasis": "A manageable rhythm.",
     "localParagraphs": [
       "For a New Smyrna Beach business, the audience may include regular customers and people discovering the area for the first time. We plan content around the customers you actually serve, with useful messages that can support both discovery and repeat visits.",
-      "Our studio is based in Springfield, Illinois, and offers remote marketing support. We agree on access, approvals, publishing responsibilities, and any photography or travel requirements before beginning. You have a direct creative partner and a clear view of the upcoming work."
+      "Our studio is based in Ormond Beach, Florida, and offers remote marketing support. We agree on access, approvals, publishing responsibilities, and any photography or travel requirements before beginning. You have a direct creative partner and a clear view of the upcoming work."
     ],
     "steps": [
       {
@@ -321,7 +321,7 @@ export const floridaServicePages = {
       },
       {
         "q": "Are you based in New Smyrna Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with New Smyrna Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with New Smyrna Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
       }
     ],
     "sectionOptions": {
@@ -464,7 +464,7 @@ export const floridaServicePages = {
     "localEmphasis": "Direct collaboration.",
     "localParagraphs": [
       "Port Orange’s business community includes dining, retail, recreation, and professional services. A useful website begins with your specific offer and the people you serve, rather than treating every business as a visitor destination.",
-      "Zion Creative is based in Springfield, Illinois, and works remotely with Port Orange businesses. We plan the pages, content responsibilities, platform, and review points together. Our Equiventures East case study also shows website and brand work for a Central Florida business."
+      "Zion Creative is based in Ormond Beach, Florida, and works remotely with Port Orange businesses. We plan the pages, content responsibilities, platform, and review points together. Our Equiventures East case study also shows website and brand work for a Central Florida business."
     ],
     "steps": [
       {
@@ -507,7 +507,7 @@ export const floridaServicePages = {
       },
       {
         "q": "Are you based in Port Orange?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Port Orange businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Port Orange businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
       }
     ],
     "sectionOptions": {
@@ -650,7 +650,7 @@ export const floridaServicePages = {
     "localEmphasis": "A handoff that helps.",
     "localParagraphs": [
       "For a Port Orange business growing through referrals, consistent materials help carry the same impression from a recommendation to a proposal or website visit. We focus the identity project on the applications your team actually uses.",
-      "You work remotely with our Springfield, Illinois studio through a defined discovery, presentation, and review process. We agree on the final file set and usage guidance so your staff and production partners know what to use after the project."
+      "You work remotely with our Ormond Beach, Florida studio through a defined discovery, presentation, and review process. We agree on the final file set and usage guidance so your staff and production partners know what to use after the project."
     ],
     "steps": [
       {
@@ -693,7 +693,7 @@ export const floridaServicePages = {
       },
       {
         "q": "Are you based in Port Orange?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Port Orange businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Port Orange businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
       }
     ],
     "sectionOptions": {
@@ -836,7 +836,7 @@ export const floridaServicePages = {
     "localEmphasis": "With room to adapt.",
     "localParagraphs": [
       "For a Port Orange service provider or independent retailer, marketing needs to fit the team’s capacity. We plan around upcoming services, promotions, and customer questions, choosing a realistic workload instead of adding channels for their own sake.",
-      "Zion Creative is based in Springfield, Illinois, and collaborates remotely. We can work with your existing staff and providers, with agreed access and review dates. Photography, travel, paid media, and specialist services are discussed separately when needed."
+      "Zion Creative is based in Ormond Beach, Florida, and collaborates remotely. We can work with your existing staff and providers, with agreed access and review dates. Photography, travel, paid media, and specialist services are discussed separately when needed."
     ],
     "steps": [
       {
@@ -879,7 +879,7 @@ export const floridaServicePages = {
       },
       {
         "q": "Are you based in Port Orange?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Port Orange businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Port Orange businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
       }
     ],
     "sectionOptions": {
@@ -1022,7 +1022,7 @@ export const floridaServicePages = {
     "localEmphasis": "From content to launch.",
     "localParagraphs": [
       "Ormond Beach’s business community spans professional services, hospitality, senior services, retail, and recreation. We plan around the specific decision your customer is making, whether that means comparing services, planning a stay, or arranging a conversation.",
-      "Our independent studio is based in Springfield, Illinois, with remote collaboration for Ormond Beach businesses. Our Central Florida portfolio includes Equiventures East, an equestrian vacation destination. We agree on scope, content needs, and review stages before development begins."
+      "Our independent studio is based in Ormond Beach, Florida, serving Ormond Beach businesses and collaborating with teams nationwide. Our Central Florida portfolio includes Equiventures East, an equestrian vacation destination. We agree on scope, content needs, and review stages before development begins."
     ],
     "steps": [
       {
@@ -1065,7 +1065,7 @@ export const floridaServicePages = {
       },
       {
         "q": "Are you based in Ormond Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Ormond Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Ormond Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
       }
     ],
     "sectionOptions": {
@@ -1251,7 +1251,7 @@ export const floridaServicePages = {
       },
       {
         "q": "Are you based in Ormond Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Ormond Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Ormond Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
       }
     ],
     "sectionOptions": {
@@ -1394,7 +1394,7 @@ export const floridaServicePages = {
     "localEmphasis": "In the same conversation.",
     "localParagraphs": [
       "Ormond Beach businesses serve different audiences, from professional service clients to hospitality guests and retail customers. We start with your specific audience and the decisions they need to make, then choose the messages and materials that support those decisions.",
-      "Our Springfield, Illinois studio offers remote planning and creative support. We can coordinate with your staff or existing providers, with clear responsibilities for approvals, publishing, and reporting. Any travel, photography, or advertising requirements are agreed separately."
+      "Our Ormond Beach, Florida studio offers remote planning and creative support. We can coordinate with your staff or existing providers, with clear responsibilities for approvals, publishing, and reporting. Any travel, photography, or advertising requirements are agreed separately."
     ],
     "steps": [
       {
@@ -1437,7 +1437,7 @@ export const floridaServicePages = {
       },
       {
         "q": "Are you based in Ormond Beach?",
-        "a": "Zion Creative is based in Springfield, Illinois, and works remotely with Ormond Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
+        "a": "Zion Creative is based in Ormond Beach, Florida, and works remotely with Ormond Beach businesses. We agree on communication, reviews, and responsibilities before the project. Any on-site work or travel is discussed and priced separately."
       }
     ],
     "sectionOptions": {

@@ -6,7 +6,7 @@ export const specialtyPages = {
     "name": "Webflow development for agencies",
     "audience": "creative agencies",
     "businessLabel": "agency",
-    "location": "Springfield, Illinois · Collaborating with creative agencies nationwide",
+    "location": "Ormond Beach, Florida · Collaborating with creative agencies nationwide",
     "headline": "Webflow development.",
     "emphasis": "Your vision, intact.",
     "intro": "A development partner who understands how much thought went into the design. We help creative agencies bring approved concepts into Webflow, carrying the details through responsive layouts, content systems, and the final handoff.",
@@ -69,7 +69,7 @@ export const specialtyPages = {
     "localTitle": "Independent studio.",
     "localEmphasis": "An extension of your team.",
     "localParagraphs": [
-      "Zion Creative is based in Springfield, Illinois and collaborates remotely with creative teams. We can join at the development stage once the visual direction is approved, or scope design assistance where the brief needs it.",
+      "Zion Creative is based in Ormond Beach, Florida and collaborates remotely with creative teams. We can join at the development stage once the visual direction is approved, or scope design assistance where the brief needs it.",
       "The working relationship should be clear from the start. We agree on who speaks with the end client, how feedback is consolidated, which work can appear publicly, and who owns each account and deliverable."
     ],
     "steps": [
@@ -161,7 +161,7 @@ export const specialtyPages = {
     "name": "Food & beverage brand websites",
     "audience": "food and beverage brands",
     "businessLabel": "brand",
-    "location": "Springfield, Illinois · Working with food & beverage brands nationwide",
+    "location": "Ormond Beach, Florida · Working with food & beverage brands nationwide",
     "headline": "Shopify websites.",
     "emphasis": "Full of brand character.",
     "intro": "Shopify development and website design for food and beverage brands with a story to tell. Bring your products, ingredients, and brand personality together in an experience that helps people understand the range and find their next step.",
@@ -238,7 +238,7 @@ export const specialtyPages = {
     "localTitle": "Food brand websites.",
     "localEmphasis": "From Springfield, outward.",
     "localParagraphs": [
-      "Zion Creative is based in Springfield, Illinois, with work spanning local food businesses and brands beyond Central Illinois. WholeMoon is a Shopify development project with design assistance; Anvil & Forge connects a Springfield brewery’s packaging and digital presence.",
+      "Zion Creative is based in Ormond Beach, Florida, with work spanning local food businesses and brands beyond Central Illinois. WholeMoon is a Shopify development project with design assistance; Anvil & Forge connects a Springfield brewery’s packaging and digital presence.",
       "For a product brand, the right website starts with the catalog, the brand assets, and the route to market. We work through those details with your team before recommending a scope or presenting an integration as part of the build."
     ],
     "steps": [
@@ -330,7 +330,7 @@ export const specialtyPages = {
     "name": "Equestrian website design",
     "audience": "equestrian businesses",
     "businessLabel": "business",
-    "location": "Springfield, Illinois · Working with equestrian businesses nationwide",
+    "location": "Ormond Beach, Florida · Working with equestrian businesses nationwide",
     "headline": "Equestrian websites.",
     "emphasis": "A sense of the place.",
     "intro": "Custom equestrian websites that introduce your people, your setting, and what you offer. Give prospective guests and clients a clear way to explore the experience, understand the details, and start a conversation.",
@@ -390,10 +390,10 @@ export const specialtyPages = {
         "alt": "Equiventures East equestrian destination website"
       }
     ],
-    "localTitle": "Based in Springfield.",
+    "localTitle": "Based in Ormond Beach.",
     "localEmphasis": "Built around your setting.",
     "localParagraphs": [
-      "Zion Creative works from Springfield, Illinois with businesses in Central Illinois and beyond. Equiventures East in Central Florida is our featured equestrian project, with a scope spanning website design, branding, photography, and video.",
+      "Zion Creative works from Ormond Beach, Florida with businesses in Central Illinois and beyond. Equiventures East in Central Florida is our featured equestrian project, with a scope spanning website design, branding, photography, and video.",
       "Your website should reflect the services, location, and experiences you actually provide. We plan the pages around those facts and discuss any booking systems, calendars, or other tools before confirming integrations."
     ],
     "steps": [
