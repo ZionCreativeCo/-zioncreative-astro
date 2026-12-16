@@ -2,4 +2,4 @@
 import Arrow from './Arrow.astro';
 const {marketing=false}=Astro.props;
 ---
-<section class="project-cta" aria-labelledby="project-cta-title"><div class="container cta-inner"><p class="eyebrow">Your next chapter starts here.</p><div><h2 id="project-cta-title">{marketing?<>What could we take<br/><em>off your plate?</em></>:<>Let’s co-create<br/><em>something great.</em></>}</h2><a class="circle-cta" href="/contact" aria-label="Start a project"><span aria-hidden="true"><Arrow /></span></a></div><p>We can’t wait to hear about your project.</p></div></section>
+<section class="project-cta" aria-labelledby="project-cta-title"><div class="container cta-inner"><div><h2 id="project-cta-title">{marketing?<>What could we take<br/><em>off your plate?</em></>:<>Let’s make your<br/><em>next move a good one.</em></>}</h2><a class="circle-cta" href="/contact" aria-label="Start a project"><span aria-hidden="true"><Arrow /></span></a></div><p>{marketing?'Tell us where you need support. We’ll help you put a plan in place.':'A new website, a sharper identity, or ongoing creative support. Tell us what you need.'}</p></div></section>
