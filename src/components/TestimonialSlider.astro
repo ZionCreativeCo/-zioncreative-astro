@@ -1,0 +1,49 @@
+---
+import testimonials from '../data/testimonials.json';
+---
+<section class="client-perspectives" aria-labelledby="perspectives-title" aria-roledescription="carousel" data-review-slider>
+  <div class="container">
+    <header class="perspectives-heading"><h2 id="perspectives-title">Some <em>kind words.</em></h2><a class="text-link" href="/testimonials">More client reviews <span aria-hidden="true">↗</span></a></header>
+    <div class="perspectives-rule" aria-hidden="true"><span data-review-progress></span></div>
+    <div class="perspectives-stage"><span class="perspectives-mark" aria-hidden="true">“</span>
+      <div class="perspectives-track" id="client-review-track" tabindex="0" role="group" aria-label="Client reviews. Use left and right arrow keys or swipe to explore." data-review-track>
+        {testimonials.map((review,index)=><figure class="perspectives-slide" role="group" aria-roledescription="slide" aria-label={`${index+1} of ${testimonials.length}`} data-review-slide><blockquote>{review.quote}</blockquote><figcaption><span class="perspectives-dash" aria-hidden="true"></span>{review.name}</figcaption></figure>)}
+      </div>
+    </div>
+    <footer class="perspectives-footer"><div class="perspectives-count" aria-hidden="true"><span data-review-current>01</span><span class="perspectives-total">/ {String(testimonials.length).padStart(2,'0')}</span></div><p class="perspectives-status" role="status" aria-live="polite" aria-atomic="true" data-review-status>Review 1 of {testimonials.length}, {testimonials[0].name}</p><div class="perspectives-controls" hidden data-review-controls><button type="button" aria-label="Previous review" aria-controls="client-review-track" data-review-prev disabled><svg viewBox="0 0 40 24" fill="none" aria-hidden="true"><path d="M35 12H5M15 3 5 12l10 9"/></svg></button><button type="button" aria-label="Next review" aria-controls="client-review-track" data-review-next><svg viewBox="0 0 40 24" fill="none" aria-hidden="true"><path d="M5 12h30M25 3l10 9-10 9"/></svg></button></div></footer>
+  </div>
+</section>
+<style>
+.client-perspectives{background:#242522;color:#f3f0e8;padding:85px 0 65px;overflow:hidden}.perspectives-heading{display:flex;justify-content:space-between;align-items:baseline;gap:25px;margin-bottom:38px}.perspectives-heading h2{font-size:clamp(35px,4.2vw,62px);letter-spacing:-.04em;line-height:1.15;margin:0}.perspectives-heading h2 em{font-weight:400}.perspectives-heading .text-link{font-size:13px;flex-shrink:0;color:#d3d1c8}.perspectives-heading .text-link span{margin-left:12px}.perspectives-rule{height:1px;background:#ffffff25;position:relative}.perspectives-rule>span{display:block;width:20%;height:2px;position:relative;top:-1px;background:var(--lime);transition:width .4s ease}.perspectives-stage{display:grid;grid-template-columns:170px minmax(0,1fr);gap:40px;padding-top:50px}.perspectives-mark{font-family:Georgia,serif;color:var(--lime);font-size:230px;line-height:.85;letter-spacing:-.09em}.perspectives-track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;align-items:start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;min-width:0;touch-action:pan-x pan-y;transition:height .3s ease}.perspectives-track::-webkit-scrollbar{display:none}.perspectives-slide{margin:0;min-width:0;padding:0 5px 5px;scroll-snap-align:start;scroll-snap-stop:always}.perspectives-slide blockquote{font-size:clamp(25px,2.85vw,43px);line-height:1.3;letter-spacing:-.027em;font-weight:400;margin:0;max-width:1050px;text-wrap:pretty}.perspectives-slide figcaption{display:flex;align-items:center;gap:15px;margin-top:32px;font-size:14px;color:#c3c2b7}.perspectives-dash{width:28px;height:1px;background:var(--lime)}.perspectives-footer{display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:35px;margin-top:35px;margin-left:210px;border-top:1px solid #ffffff25}.perspectives-count{display:flex;align-items:baseline;gap:14px;font-size:24px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.perspectives-total{font-size:14px;color:#91948a}.perspectives-controls{display:flex;gap:12px}.perspectives-controls[hidden]{display:none}.perspectives-controls button{width:66px;height:52px;display:grid;place-items:center;border:1px solid #8b8f7d;border-radius:6px;background:transparent;color:#f3f0e8;cursor:pointer;transition:background .2s,color .2s,border-color .2s;touch-action:manipulation}.perspectives-controls button svg{width:30px;height:22px;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.perspectives-controls button:disabled{opacity:.3;cursor:default}.perspectives-track:focus-visible,.perspectives-controls button:focus-visible{outline:2px solid var(--lime);outline-offset:5px}.perspectives-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}@media(hover:hover) and (pointer:fine){.perspectives-controls button:not(:disabled):hover{background:var(--lime);border-color:var(--lime);color:#242522}}@media(max-width:1000px){.perspectives-stage{grid-template-columns:90px minmax(0,1fr);gap:25px}.perspectives-mark{font-size:160px}.perspectives-footer{margin-left:115px}}@media(max-width:760px){.client-perspectives{padding:55px 0 40px}.perspectives-heading{display:block;margin-bottom:28px}.perspectives-heading .text-link{margin-top:20px;display:inline-flex}.perspectives-stage{grid-template-columns:1fr;gap:0;padding-top:30px}.perspectives-mark{font-size:110px;height:65px}.perspectives-slide{padding-inline:2px}.perspectives-slide blockquote{font-size:25px;line-height:1.38;letter-spacing:-.02em}.perspectives-slide figcaption{margin-top:26px;font-size:13px}.perspectives-footer{margin-left:0;margin-top:30px;padding-top:24px}.perspectives-controls button{width:60px;height:50px}.perspectives-count{font-size:22px}}@media(prefers-reduced-motion:reduce){.perspectives-track,.perspectives-rule>span,.perspectives-controls button{transition:none}}
+</style>
+<script>
+document.querySelectorAll<HTMLElement>('[data-review-slider]').forEach(root=>{
+ const track=root.querySelector<HTMLElement>('[data-review-track]')!;
+ const slides=[...root.querySelectorAll<HTMLElement>('[data-review-slide]')];
+ const prev=root.querySelector<HTMLButtonElement>('[data-review-prev]')!;
+ const next=root.querySelector<HTMLButtonElement>('[data-review-next]')!;
+ const count=root.querySelector<HTMLElement>('[data-review-current]')!;
+ const progress=root.querySelector<HTMLElement>('[data-review-progress]')!;
+ const status=root.querySelector<HTMLElement>('[data-review-status]')!;
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ let current=0,frame=0,width=track.clientWidth;
+ function render(){
+  if(track.clientWidth!==width){width=track.clientWidth;track.scrollTo({left:current*width,behavior:'instant'});}
+  const index=Math.min(slides.length-1,Math.max(0,Math.round(track.scrollLeft/track.clientWidth)));
+  const changed=index!==current;current=index;
+  count.textContent=String(current+1).padStart(2,'0');
+  progress.style.width=`${(current+1)/slides.length*100}%`;
+  prev.disabled=current===0;next.disabled=current===slides.length-1;
+  slides.forEach((slide,i)=>slide.setAttribute('aria-hidden',String(i!==current)));
+  track.style.height=`${Math.ceil(slides[current].getBoundingClientRect().height)}px`;
+  if(changed)status.textContent=`Review ${current+1} of ${slides.length}, ${slides[current].querySelector('figcaption')!.textContent}`;
+ }
+ function move(direction:number){track.scrollTo({left:Math.max(0,Math.min(slides.length-1,current+direction))*track.clientWidth,behavior:reduced.matches?'auto':'smooth'});}
+ prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+ track.addEventListener('keydown',event=>{if(event.target!==track)return;if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();move(event.key==='ArrowRight'?1:-1);}});
+ track.addEventListener('scroll',()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(render);},{passive:true});
+ new ResizeObserver(render).observe(track);
+ slides.forEach(slide=>new ResizeObserver(render).observe(slide));
+ root.querySelector<HTMLElement>('[data-review-controls]')!.hidden=false;render();
+});
+</script>
